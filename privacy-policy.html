@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Privacy Policy for the RevertPath mobile application."
+    />
+    <meta name="theme-color" content="#103f35" />
+    <link
+      rel="canonical"
+      href="https://himmy504.github.io/revertpath-privacy/privacy-policy.html"
+    />
+    <title>Privacy Policy | RevertPath</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --forest: #103f35;
+        --forest-soft: #1c5a4c;
+        --cream: #f8f2e5;
+        --paper: #fffdf8;
+        --gold: #c99336;
+        --gold-soft: #ecd5a1;
+        --sage: #dfe6d8;
+        --ink: #18312b;
+        --muted: #52645f;
+        --line: #d8ddcf;
+        --shadow: 0 24px 60px rgba(19, 55, 47, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 8% 2%, rgba(201, 147, 54, 0.12), transparent 28rem),
+          linear-gradient(180deg, #fbf7ed 0%, var(--cream) 100%);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.72;
+      }
+
+      a {
+        color: var(--forest-soft);
+        font-weight: 700;
+        text-underline-offset: 0.18em;
+      }
+
+      a:hover {
+        color: #0b332b;
+      }
+
+      a:focus-visible {
+        border-radius: 4px;
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        background: var(--forest);
+        color: #fff;
+      }
+
+      .hero::before,
+      .hero::after {
+        position: absolute;
+        border: 1px solid rgba(236, 213, 161, 0.18);
+        border-radius: 50%;
+        content: "";
+      }
+
+      .hero::before {
+        width: 32rem;
+        height: 32rem;
+        top: -20rem;
+        right: -7rem;
+      }
+
+      .hero::after {
+        width: 20rem;
+        height: 20rem;
+        bottom: -15rem;
+        left: -5rem;
+      }
+
+      .hero-inner,
+      main,
+      footer {
+        width: min(100% - 36px, 880px);
+        margin-inline: auto;
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        padding: 58px 0 70px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        margin-bottom: 50px;
+        font-size: 1.18rem;
+        font-weight: 850;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 43px;
+        height: 43px;
+        place-items: center;
+        border: 1px solid rgba(236, 213, 161, 0.48);
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        margin: 0 0 13px;
+        color: var(--gold-soft);
+        font-size: 0.79rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 28px;
+        height: 1px;
+        background: var(--gold);
+        content: "";
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+      }
+
+      h1 {
+        max-width: 720px;
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2.65rem, 8vw, 4.6rem);
+        font-weight: 600;
+      }
+
+      .hero-copy {
+        max-width: 690px;
+        margin: 19px 0 0;
+        color: #e5eee9;
+        font-size: 1.08rem;
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 28px;
+        margin-top: 30px;
+        color: #cbdad4;
+        font-size: 0.88rem;
+      }
+
+      main {
+        padding: 52px 0 76px;
+      }
+
+      .summary {
+        position: relative;
+        margin-top: -86px;
+        margin-bottom: 54px;
+        padding: 30px;
+        border: 1px solid var(--gold-soft);
+        border-radius: 24px;
+        background: var(--paper);
+        box-shadow: var(--shadow);
+      }
+
+      .summary h2 {
+        margin: 0 0 9px;
+        color: var(--forest);
+        font-size: 1.35rem;
+      }
+
+      .summary p {
+        margin: 0;
+      }
+
+      .facts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 22px;
+      }
+
+      .fact {
+        min-height: 96px;
+        padding: 16px;
+        border-radius: 15px;
+        background: #f3f5ed;
+      }
+
+      .fact strong {
+        display: block;
+        margin-bottom: 3px;
+        color: var(--forest);
+        font-size: 0.94rem;
+      }
+
+      .fact span {
+        color: var(--muted);
+        font-size: 0.87rem;
+        line-height: 1.45;
+      }
+
+      .policy-section {
+        padding: 34px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .policy-section:first-of-type {
+        border-top: 0;
+      }
+
+      .section-number {
+        display: inline-grid;
+        width: 34px;
+        height: 34px;
+        margin-bottom: 13px;
+        place-items: center;
+        border: 1px solid var(--gold-soft);
+        border-radius: 50%;
+        color: var(--forest);
+        font-size: 0.8rem;
+        font-weight: 850;
+      }
+
+      h2 {
+        margin: 0 0 16px;
+        color: var(--forest);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(1.65rem, 5vw, 2.15rem);
+        font-weight: 600;
+      }
+
+      h3 {
+        margin: 28px 0 7px;
+        color: var(--forest);
+        font-size: 1.08rem;
+      }
+
+      p,
+      ul {
+        margin-top: 0;
+      }
+
+      li + li {
+        margin-top: 9px;
+      }
+
+      .data-card {
+        margin: 18px 0;
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 17px;
+        background: rgba(255, 255, 255, 0.64);
+      }
+
+      .data-card h3 {
+        margin-top: 0;
+      }
+
+      .note {
+        padding: 18px 20px;
+        border-left: 4px solid var(--gold);
+        border-radius: 0 13px 13px 0;
+        background: #f2ead8;
+      }
+
+      .contact-card {
+        padding: 28px;
+        border-radius: 22px;
+        background: var(--forest);
+        color: #e6efeb;
+      }
+
+      .contact-card h2 {
+        color: #fff;
+      }
+
+      .contact-card a {
+        color: var(--gold-soft);
+      }
+
+      footer {
+        padding: 26px 0 44px;
+        border-top: 1px solid rgba(16, 63, 53, 0.14);
+        color: var(--muted);
+        font-size: 0.84rem;
+        text-align: center;
+      }
+
+      @media (max-width: 650px) {
+        body {
+          font-size: 16px;
+        }
+
+        .hero-inner {
+          padding-top: 34px;
+        }
+
+        .brand {
+          margin-bottom: 36px;
+        }
+
+        .facts {
+          grid-template-columns: 1fr;
+        }
+
+        .summary,
+        .contact-card {
+          padding: 22px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        .hero {
+          background: #fff;
+          color: #000;
+        }
+
+        .hero-copy,
+        .meta,
+        .eyebrow {
+          color: #333;
+        }
+
+        .summary {
+          margin-top: 0;
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="25" height="25" viewBox="0 0 25 25" fill="none">
+              <path d="M4 21V10.5L12.5 3 21 10.5V21" stroke="#ECD5A1" stroke-width="1.8" />
+              <path d="M8 21c1.5-5 4-7.8 8.5-11" stroke="#C99336" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </span>
+          RevertPath
+        </div>
+        <p class="eyebrow">Your privacy, explained clearly</p>
+        <h1>Privacy Policy</h1>
+        <p class="hero-copy">
+          This policy explains what information the RevertPath mobile application
+          processes, what stays on your device, and what happens when you choose to use
+          an external service.
+        </p>
+        <div class="meta">
+          <span>Last updated: 11 August 2026</span>
+          <span>Application ID: com.revertpath.app</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="summary" aria-labelledby="plain-language-heading">
+        <h2 id="plain-language-heading">In plain language</h2>
+        <p>
+          RevertPath does not require an account and does not operate an advertising or
+          analytics system. Your learning progress and reading preferences are saved on
+          your device. Information leaves the app only when an embedded YouTube player
+          connects to YouTube or when you voluntarily open and submit the Google Forms
+          feedback form.
+        </p>
+        <div class="facts">
+          <div class="fact">
+            <strong>No account required</strong>
+            <span>We do not ask you to create a RevertPath profile.</span>
+          </div>
+          <div class="fact">
+            <strong>Progress stays local</strong>
+            <span>Course progress and display preferences remain on your device.</span>
+          </div>
+          <div class="fact">
+            <strong>No advertising SDKs</strong>
+            <span>RevertPath does not include ads or third-party analytics SDKs.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="policy-section" aria-labelledby="scope-heading">
+        <span class="section-number" aria-hidden="true">01</span>
+        <h2 id="scope-heading">Who this policy applies to</h2>
+        <p>
+          This Privacy Policy applies to the RevertPath mobile application
+          ("RevertPath", "the app", "we", "us", or "our"), including the Android
+          application identified by the package name <strong>com.revertpath.app</strong>.
+          RevertPath is a structured educational guide for new Muslims.
+        </p>
+        <p>
+          This policy covers the current version of the app. It does not replace the
+          privacy policies of third-party services that you may choose to use through
+          the app.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="data-heading">
+        <span class="section-number" aria-hidden="true">02</span>
+        <h2 id="data-heading">Information processed by RevertPath</h2>
+
+        <div class="data-card">
+          <h3>Learning progress and app preferences</h3>
+          <p>
+            RevertPath stores your number of completed lessons, selected course section,
+            dark-mode preference, and chosen reading size in the app's private storage on
+            your device. This information is used only to restore your journey and display
+            preferences when you reopen the app.
+          </p>
+          <p>
+            RevertPath does not transmit this local information to us, does not associate
+            it with your identity, and does not use it for advertising or analytics.
+          </p>
+        </div>
+
+        <div class="data-card">
+          <h3>Feedback you choose to submit</h3>
+          <p>
+            The app includes an optional link to a feedback form hosted by Google Forms.
+            If you submit the form, we receive the feedback and any identifying or contact
+            information you choose to include. Google also processes the information as
+            the form provider.
+          </p>
+          <p>
+            We use submitted feedback to understand problems, respond where appropriate,
+            and improve RevertPath. Please do not include sensitive personal information
+            that is not necessary for your request.
+          </p>
+        </div>
+
+        <h3>Information we do not request</h3>
+        <p>
+          RevertPath does not ask for a RevertPath account, name, phone number, precise
+          location, contacts, photos, files, camera, microphone, payment details, or
+          advertising identifier. The app does not contain an advertising SDK or a
+          third-party analytics SDK.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="third-parties-heading">
+        <span class="section-number" aria-hidden="true">03</span>
+        <h2 id="third-parties-heading">Third-party services</h2>
+
+        <h3>YouTube embedded video player</h3>
+        <p>
+          Some lessons contain an embedded YouTube player. When a lesson containing the
+          player is opened or you interact with the player, the player may connect to
+          Google and YouTube. Depending on your device, account, and privacy settings,
+          Google may process information such as your IP address, device or browser
+          information, cookies or similar identifiers, and video viewing or interaction
+          activity. This processing is controlled by Google, not RevertPath.
+        </p>
+        <p>
+          You can learn more in the
+          <a href="https://policies.google.com/privacy" rel="external noreferrer">Google Privacy Policy</a>
+          and review
+          <a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" rel="external noreferrer">YouTube's privacy controls</a>.
+        </p>
+
+        <h3>Google Forms</h3>
+        <p>
+          When you select “Share feedback,” RevertPath opens a Google Forms page outside
+          the app. Using and submitting that form is optional. Information submitted
+          through the form is processed by Google and made available to RevertPath for
+          the purposes described above. Google's own privacy terms apply to its service.
+        </p>
+
+        <h3>Google Play</h3>
+        <p>
+          If you download or update RevertPath through Google Play, Google may independently
+          process device, account, purchase, installation, diagnostic, and usage information
+          under its own privacy policy. RevertPath may receive aggregated or diagnostic
+          information through Play Console, such as installation statistics and Android
+          vitals, to maintain app quality. We do not use this information to build personal
+          user profiles.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="sharing-heading">
+        <span class="section-number" aria-hidden="true">04</span>
+        <h2 id="sharing-heading">How information is used and shared</h2>
+        <p>RevertPath uses information only to:</p>
+        <ul>
+          <li>save and restore course progress and display preferences on your device;</li>
+          <li>provide embedded educational video content that you choose to access;</li>
+          <li>review, respond to, and act on feedback you voluntarily submit;</li>
+          <li>maintain security, diagnose technical problems, and improve the app; and</li>
+          <li>comply with applicable legal obligations.</li>
+        </ul>
+        <p>
+          We do not sell or rent personal information. We do not share personal information
+          with advertisers. Information is disclosed to Google only when needed to provide
+          the optional YouTube, Google Forms, or Google Play services described in this
+          policy, or when disclosure is required by law or necessary to protect users,
+          rights, and security.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="retention-heading">
+        <span class="section-number" aria-hidden="true">05</span>
+        <h2 id="retention-heading">Retention and deletion</h2>
+        <h3>On-device information</h3>
+        <p>
+          Course progress and app preferences remain on your device until you reset them,
+          clear the app's storage, or uninstall the app. “Reset course progress” returns
+          the course to its initial state but keeps reading and appearance preferences.
+          To remove all locally stored RevertPath information, clear the app's storage in
+          your device settings or uninstall the app.
+        </p>
+
+        <h3>Feedback information</h3>
+        <p>
+          Feedback submissions are retained only for as long as reasonably necessary to
+          review the submission, respond where appropriate, improve the app, resolve a
+          dispute, or meet legal obligations. We then delete or anonymise the information
+          when it is no longer needed.
+        </p>
+        <p>
+          You may request access to or deletion of an identifiable feedback submission by
+          using the contact form below and providing enough information for us to locate it.
+          Third-party services retain and delete information according to their own policies
+          and account controls.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="security-heading">
+        <span class="section-number" aria-hidden="true">06</span>
+        <h2 id="security-heading">Security</h2>
+        <p>
+          Local app information is kept within the app's private device storage and is
+          protected by the security controls of your operating system and device. External
+          Google and YouTube pages are accessed using encrypted HTTPS connections. We take
+          reasonable steps to limit access to feedback submissions and protect them from
+          unauthorised access, alteration, disclosure, or loss.
+        </p>
+        <p class="note">
+          No storage or transmission method is completely secure. Please keep your device
+          protected and avoid sending unnecessary sensitive information through the feedback
+          form.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="children-heading">
+        <span class="section-number" aria-hidden="true">07</span>
+        <h2 id="children-heading">Children's privacy</h2>
+        <p>
+          RevertPath does not require users to provide personal information to access its
+          educational content. Children should not submit personal information through the
+          optional feedback form without the involvement and permission of a parent or legal
+          guardian. If you believe a child has submitted personal information to us, please
+          contact us so that we can review and delete it where appropriate.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="international-heading">
+        <span class="section-number" aria-hidden="true">08</span>
+        <h2 id="international-heading">International processing</h2>
+        <p>
+          Google and YouTube operate internationally. Information processed through their
+          services may be handled in countries other than the country where you live. Their
+          privacy policies describe the safeguards and legal frameworks they use for such
+          processing.
+        </p>
+      </section>
+
+      <section class="policy-section" aria-labelledby="changes-heading">
+        <span class="section-number" aria-hidden="true">09</span>
+        <h2 id="changes-heading">Changes to this policy</h2>
+        <p>
+          We may update this Privacy Policy when RevertPath's features, data practices, or
+          legal obligations change. The revised policy will be posted on this page and the
+          “Last updated” date will be changed. Material changes will be communicated through
+          the app or its store listing where appropriate.
+        </p>
+      </section>
+
+      <section class="contact-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact and privacy requests</h2>
+        <p>
+          RevertPath is the developer responsible for this policy. For privacy questions,
+          concerns, access requests, or deletion requests, use our feedback and privacy
+          enquiry form:
+        </p>
+        <p>
+          <a href="https://forms.gle/7eywDh4bhaSWZha18" rel="external noreferrer">
+            Open the RevertPath contact form
+          </a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 RevertPath · Privacy Policy for the RevertPath mobile application</p>
+    </footer>
+  </body>
+</html>
