@@ -7,7 +7,8 @@
       name="description"
       content="Privacy Policy for the RevertPath mobile application."
     />
-    <meta name="theme-color" content="#103f35" />
+    <meta name="theme-color" content="#1d3557" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f141d" media="(prefers-color-scheme: dark)" />
     <link
       rel="canonical"
       href="https://himmy504.github.io/revertpath-privacy/privacy-policy.html"
@@ -15,18 +16,42 @@
     <title>Privacy Policy | RevertPath</title>
     <style>
       :root {
-        color-scheme: light;
-        --forest: #103f35;
-        --forest-soft: #1c5a4c;
-        --cream: #f8f2e5;
-        --paper: #fffdf8;
-        --gold: #c99336;
-        --gold-soft: #ecd5a1;
-        --sage: #dfe6d8;
-        --ink: #18312b;
-        --muted: #52645f;
-        --line: #d8ddcf;
-        --shadow: 0 24px 60px rgba(19, 55, 47, 0.12);
+        color-scheme: light dark;
+        --maritime: #1d3557;
+        --maritime-deep: #12233b;
+        --maritime-soft: #485e7a;
+        --cobalt: #2563c9;
+        --cobalt-action: #1d52ae;
+        --cobalt-bright: #7bb2fa;
+        --cobalt-tint: #edf4ff;
+        --cobalt-border: #c2d8fb;
+        --canvas: #f7f8fb;
+        --canvas-top: #fbfcfe;
+        --surface: #ffffff;
+        --surface-subtle: #edf1f7;
+        --ink: #161e2b;
+        --muted: #546275;
+        --line: #dce3ee;
+        --shadow: 0 24px 56px rgba(18, 35, 59, 0.11);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --maritime: #f1f5fa;
+          --maritime-soft: #a6b5c9;
+          --cobalt: #4e8df0;
+          --cobalt-action: #8ec0ff;
+          --cobalt-tint: #1a2840;
+          --cobalt-border: #304e7d;
+          --canvas: #0f141d;
+          --canvas-top: #121824;
+          --surface: #171f2c;
+          --surface-subtle: #202b3d;
+          --ink: #e4ebf5;
+          --muted: #a6b5c9;
+          --line: #2b394f;
+          --shadow: 0 26px 60px rgba(4, 8, 16, 0.45);
+        }
       }
 
       * {
@@ -39,51 +64,50 @@
 
       body {
         margin: 0;
-        background:
-          radial-gradient(circle at 8% 2%, rgba(201, 147, 54, 0.12), transparent 28rem),
-          linear-gradient(180deg, #fbf7ed 0%, var(--cream) 100%);
+        background: linear-gradient(180deg, var(--canvas-top) 0%, var(--canvas) 100%);
         color: var(--ink);
-        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        font-family: Inter, Roboto, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
           "Segoe UI", sans-serif;
         font-size: 17px;
         line-height: 1.72;
       }
 
       a {
-        color: var(--forest-soft);
+        color: var(--cobalt-action);
         font-weight: 700;
-        text-underline-offset: 0.18em;
+        text-underline-offset: 0.2em;
       }
 
       a:hover {
-        color: #0b332b;
+        opacity: 0.85;
       }
 
       a:focus-visible {
         border-radius: 4px;
-        outline: 3px solid var(--gold);
+        outline: 3px solid var(--cobalt);
         outline-offset: 3px;
       }
 
       .hero {
         position: relative;
         overflow: hidden;
-        background: var(--forest);
-        color: #fff;
+        background: linear-gradient(155deg, #1d3557 0%, #11223b 100%);
+        color: #f3f7fc;
       }
 
       .hero::before,
       .hero::after {
         position: absolute;
-        border: 1px solid rgba(236, 213, 161, 0.18);
+        border: 1px solid rgba(147, 197, 253, 0.14);
         border-radius: 50%;
         content: "";
+        pointer-events: none;
       }
 
       .hero::before {
         width: 32rem;
         height: 32rem;
-        top: -20rem;
+        top: -19rem;
         right: -7rem;
       }
 
@@ -104,45 +128,47 @@
       .hero-inner {
         position: relative;
         z-index: 1;
-        padding: 58px 0 70px;
+        padding: 56px 0 88px;
       }
 
       .brand {
         display: flex;
         align-items: center;
         gap: 13px;
-        margin-bottom: 50px;
-        font-size: 1.18rem;
-        font-weight: 850;
+        margin-bottom: 46px;
+        font-size: 1.2rem;
+        font-weight: 800;
         letter-spacing: -0.02em;
+        color: #ffffff;
       }
 
       .brand-mark {
         display: grid;
-        width: 43px;
-        height: 43px;
+        width: 44px;
+        height: 44px;
         place-items: center;
-        border: 1px solid rgba(236, 213, 161, 0.48);
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(147, 197, 253, 0.34);
+        border-radius: 12px;
+        background: linear-gradient(145deg, #254777 0%, #162b4a 100%);
       }
 
       .eyebrow {
         display: inline-flex;
         align-items: center;
-        gap: 9px;
-        margin: 0 0 13px;
-        color: var(--gold-soft);
-        font-size: 0.79rem;
+        gap: 10px;
+        margin: 0 0 12px;
+        color: #93c0f8;
+        font-size: 0.78rem;
         font-weight: 800;
-        letter-spacing: 0.14em;
+        letter-spacing: 0.13em;
         text-transform: uppercase;
       }
 
       .eyebrow::before {
-        width: 28px;
-        height: 1px;
-        background: var(--gold);
+        width: 26px;
+        height: 2px;
+        border-radius: 99px;
+        background: #4e8df0;
         content: "";
       }
 
@@ -156,46 +182,48 @@
       h1 {
         max-width: 720px;
         margin: 0;
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(2.65rem, 8vw, 4.6rem);
-        font-weight: 600;
+        color: #ffffff;
+        font-size: clamp(2.45rem, 7vw, 4rem);
+        font-weight: 800;
       }
 
       .hero-copy {
         max-width: 690px;
-        margin: 19px 0 0;
-        color: #e5eee9;
-        font-size: 1.08rem;
+        margin: 18px 0 0;
+        color: #d6e3f3;
+        font-size: 1.06rem;
       }
 
       .meta {
         display: flex;
         flex-wrap: wrap;
         gap: 10px 28px;
-        margin-top: 30px;
-        color: #cbdad4;
+        margin-top: 28px;
+        color: #adc3df;
         font-size: 0.88rem;
+        font-weight: 500;
       }
 
       main {
-        padding: 52px 0 76px;
+        padding: 48px 0 76px;
       }
 
       .summary {
         position: relative;
-        margin-top: -86px;
-        margin-bottom: 54px;
+        margin-top: -92px;
+        margin-bottom: 52px;
         padding: 30px;
-        border: 1px solid var(--gold-soft);
-        border-radius: 24px;
-        background: var(--paper);
+        border: 1px solid var(--cobalt-border);
+        border-radius: 22px;
+        background: var(--surface);
         box-shadow: var(--shadow);
       }
 
       .summary h2 {
-        margin: 0 0 9px;
-        color: var(--forest);
+        margin: 0 0 10px;
+        color: var(--maritime);
         font-size: 1.35rem;
+        font-weight: 800;
       }
 
       .summary p {
@@ -212,14 +240,15 @@
       .fact {
         min-height: 96px;
         padding: 16px;
+        border: 1px solid var(--line);
         border-radius: 15px;
-        background: #f3f5ed;
+        background: var(--surface-subtle);
       }
 
       .fact strong {
         display: block;
-        margin-bottom: 3px;
-        color: var(--forest);
+        margin-bottom: 4px;
+        color: var(--maritime);
         font-size: 0.94rem;
       }
 
@@ -244,25 +273,26 @@
         height: 34px;
         margin-bottom: 13px;
         place-items: center;
-        border: 1px solid var(--gold-soft);
-        border-radius: 50%;
-        color: var(--forest);
+        border: 1px solid var(--cobalt-border);
+        border-radius: 10px;
+        background: var(--cobalt-tint);
+        color: var(--cobalt-action);
         font-size: 0.8rem;
-        font-weight: 850;
+        font-weight: 800;
       }
 
       h2 {
         margin: 0 0 16px;
-        color: var(--forest);
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(1.65rem, 5vw, 2.15rem);
-        font-weight: 600;
+        color: var(--maritime);
+        font-size: clamp(1.5rem, 4.5vw, 1.95rem);
+        font-weight: 800;
       }
 
       h3 {
-        margin: 28px 0 7px;
-        color: var(--forest);
+        margin: 26px 0 8px;
+        color: var(--maritime);
         font-size: 1.08rem;
+        font-weight: 700;
       }
 
       p,
@@ -279,7 +309,7 @@
         padding: 22px;
         border: 1px solid var(--line);
         border-radius: 17px;
-        background: rgba(255, 255, 255, 0.64);
+        background: var(--surface);
       }
 
       .data-card h3 {
@@ -288,29 +318,30 @@
 
       .note {
         padding: 18px 20px;
-        border-left: 4px solid var(--gold);
+        border-left: 4px solid var(--cobalt);
         border-radius: 0 13px 13px 0;
-        background: #f2ead8;
+        background: var(--cobalt-tint);
       }
 
       .contact-card {
-        padding: 28px;
+        padding: 30px;
+        border: 1px solid rgba(123, 178, 250, 0.28);
         border-radius: 22px;
-        background: var(--forest);
-        color: #e6efeb;
+        background: linear-gradient(155deg, #1d3557 0%, #12233b 100%);
+        color: #d8e4f4;
       }
 
       .contact-card h2 {
-        color: #fff;
+        color: #ffffff;
       }
 
       .contact-card a {
-        color: var(--gold-soft);
+        color: #8ec0ff;
       }
 
       footer {
         padding: 26px 0 44px;
-        border-top: 1px solid rgba(16, 63, 53, 0.14);
+        border-top: 1px solid var(--line);
         color: var(--muted);
         font-size: 0.84rem;
         text-align: center;
@@ -326,7 +357,7 @@
         }
 
         .brand {
-          margin-bottom: 36px;
+          margin-bottom: 34px;
         }
 
         .facts {
@@ -348,10 +379,19 @@
       @media print {
         body {
           background: #fff;
+          color: #000;
         }
 
-        .hero {
+        .hero,
+        .contact-card {
           background: #fff;
+          color: #000;
+          border: 1px solid #ccc;
+        }
+
+        .hero h1,
+        .contact-card h2,
+        .brand {
           color: #000;
         }
 
@@ -373,9 +413,15 @@
       <div class="hero-inner">
         <div class="brand">
           <span class="brand-mark" aria-hidden="true">
-            <svg width="25" height="25" viewBox="0 0 25 25" fill="none">
-              <path d="M4 21V10.5L12.5 3 21 10.5V21" stroke="#ECD5A1" stroke-width="1.8" />
-              <path d="M8 21c1.5-5 4-7.8 8.5-11" stroke="#C99336" stroke-width="1.8" stroke-linecap="round" />
+            <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+              <path
+                d="M9 23C9 16.5 16 16.5 16 16C16 15.5 23 15.5 23 9"
+                stroke="#F1F5FA"
+                stroke-width="3.2"
+                stroke-linecap="round"
+              />
+              <circle cx="9" cy="23" r="3.4" fill="#1D3557" stroke="#93C0F8" stroke-width="2.2" />
+              <circle cx="23" cy="9" r="3.6" fill="#4E8DF0" stroke="#F1F5FA" stroke-width="2" />
             </svg>
           </span>
           RevertPath
@@ -384,11 +430,12 @@
         <h1>Privacy Policy</h1>
         <p class="hero-copy">
           This policy explains what information the RevertPath mobile application
-          processes, what stays on your device, and what happens when you choose to use
-          an external service, including an optional Google Play purchase.
+          processes, how optional Private Mode works strictly on your device, and what
+          happens when you choose to use an external service such as YouTube, Google
+          Forms, or Google Play.
         </p>
         <div class="meta">
-          <span>Last updated: 13 August 2026</span>
+          <span>Last updated: 25 December 2026</span>
           <span>Application ID: com.revertpath.app</span>
         </div>
       </div>
@@ -399,24 +446,24 @@
         <h2 id="plain-language-heading">In plain language</h2>
         <p>
           RevertPath does not require an account and does not operate an advertising or
-          analytics system. Your learning progress and reading preferences are saved on
-          your device. Information leaves the app only when an embedded YouTube player
-          connects to YouTube or when you voluntarily open and submit the Google Forms
-          feedback form or choose to make an optional support purchase through
-          Google Play.
+          analytics system. Your learning progress, reading preferences, and optional
+          Private Mode settings stay strictly on your device. Information leaves the app
+          only when an embedded YouTube player connects to YouTube, when Android checks
+          for app updates through Google Play, or when you voluntarily open the Google
+          Forms feedback form or make an optional support purchase through Google Play.
         </p>
         <div class="facts">
           <div class="fact">
             <strong>No account required</strong>
-            <span>We do not ask you to create a RevertPath profile.</span>
+            <span>We do not ask you to create a RevertPath profile or sign in.</span>
           </div>
           <div class="fact">
-            <strong>Progress stays local</strong>
-            <span>Course progress and display preferences remain on your device.</span>
+            <strong>Everything stays local</strong>
+            <span>Progress, display settings, and Private Mode lock stay on your device.</span>
           </div>
           <div class="fact">
-            <strong>No advertising SDKs</strong>
-            <span>RevertPath does not include ads or third-party analytics SDKs.</span>
+            <strong>No ads or trackers</strong>
+            <span>RevertPath contains zero ad networks or third-party analytics SDKs.</span>
           </div>
         </div>
       </section>
@@ -427,7 +474,9 @@
         <p>
           This Privacy Policy applies to the RevertPath mobile application
           ("RevertPath", "the app", "we", "us", or "our"), including the Android
-          application identified by the package name <strong>com.revertpath.app</strong>.
+          application identified by the package name <strong>com.revertpath.app</strong>
+          (which may optionally appear under the disguised local launcher name
+          <strong>QuickNotes</strong> when Private Mode disguise is enabled on your device).
           RevertPath is a structured educational guide for new Muslims.
         </p>
         <p>
@@ -444,15 +493,49 @@
         <div class="data-card">
           <h3>Learning progress and app preferences</h3>
           <p>
-            RevertPath stores your number of completed lessons, selected course section,
-            dark-mode preference, and chosen reading size in the app's private storage on
-            your device. This information is used only to restore your journey and display
-            preferences when you reopen the app.
+            RevertPath stores your completed lessons, selected course stage, appearance
+            mode (dark or light), interaction sound setting, and chosen reading size in
+            the app's private storage on your device. This information is used solely to
+            restore your journey and display preferences when you reopen the app.
           </p>
           <p>
             RevertPath does not transmit this local information to us, does not associate
             it with your identity, and does not use it for advertising or analytics.
           </p>
+        </div>
+
+        <div class="data-card">
+          <h3>Private Mode, app lock, and biometrics (on-device only)</h3>
+          <p>
+            RevertPath includes an optional <strong>Private Mode</strong> designed to
+            help protect your privacy on shared or inspected devices. Every Private Mode
+            feature operates entirely on your device:
+          </p>
+          <ul>
+            <li>
+              <strong>Optional 4-digit Private PIN:</strong> If you set an in-app
+              Private PIN, RevertPath stores only a random-salted, one-way cryptographic
+              hash (iterated SHA-256) in the app's private local storage. Your actual PIN
+              is never stored in plain text, never leaves your device, and cannot be
+              viewed or recovered by us.
+            </li>
+            <li>
+              <strong>Device biometric or screen-lock unlock:</strong> If you enable app
+              lock using your device's fingerprint, face unlock, or screen lock
+              (requiring Android's <code>USE_BIOMETRIC</code> /
+              <code>USE_FINGERPRINT</code> permissions), authentication is handled
+              exclusively by Android's operating system. RevertPath never accesses,
+              reads, collects, stores, or transmits your biometric templates or device
+              passcode — the operating system only reports whether verification succeeded.
+            </li>
+            <li>
+              <strong>App icon &amp; name disguise and screen protection:</strong>
+              Turning on disguise switches only the local Android launcher icon and label
+              to <em>QuickNotes</em> and sets Android's local secure-window flag
+              (<code>FLAG_SECURE</code>) to hide app previews in Recent Apps and prevent
+              screenshots or screen recordings while active. No data is transmitted.
+            </li>
+          </ul>
         </div>
 
         <div class="data-card">
@@ -489,10 +572,10 @@
 
         <h3>Information we do not request</h3>
         <p>
-          RevertPath does not ask for a RevertPath account, name, phone number, precise
-          location, contacts, photos, files, camera, microphone, payment card or bank
-          details, or advertising identifier. The app does not contain an advertising
-          SDK or a third-party analytics SDK.
+          RevertPath does not ask for a RevertPath account, name, phone number, biometric
+          data, precise location, contacts, photos, files, camera, microphone, payment
+          card or bank details, or advertising identifier. The app does not contain an
+          advertising SDK or a third-party analytics SDK.
         </p>
       </section>
 
@@ -524,16 +607,17 @@
           the purposes described above. Google's own privacy terms apply to its service.
         </p>
 
-        <h3>Google Play</h3>
+        <h3>Google Play (updates, installs, and optional purchases)</h3>
         <p>
-          If you download, update, or make an optional support purchase in RevertPath
-          through Google Play, Google may independently process device, account, payment,
-          purchase, installation, diagnostic, and usage information under its own privacy
-          policy. RevertPath may receive transaction status and order information needed
-          to complete purchases, along with aggregated or diagnostic information through
-          Play Console, such as sales reports, installation statistics, and Android vitals.
-          We do not receive full payment-card or bank details and do not use this information
-          to build personal user profiles.
+          If you download RevertPath, receive in-app update checks, or make an optional
+          support purchase through Google Play, Google may independently process device,
+          account, payment, purchase, installation, diagnostic, and usage information
+          under its own privacy policy. RevertPath may receive transaction status and
+          order information needed to complete purchases, along with aggregated or
+          diagnostic information through Play Console, such as sales reports,
+          installation statistics, and Android vitals. We do not receive full
+          payment-card or bank details and do not use this information to build personal
+          user profiles.
         </p>
       </section>
 
@@ -542,8 +626,10 @@
         <h2 id="sharing-heading">How information is used and shared</h2>
         <p>RevertPath uses information only to:</p>
         <ul>
-          <li>save and restore course progress and display preferences on your device;</li>
+          <li>save and restore course progress, display, sound, and Private Mode settings on your device;</li>
+          <li>verify local access when you enable Private Mode app lock;</li>
           <li>provide embedded educational video content that you choose to access;</li>
+          <li>check for and deliver optional app updates through Google Play;</li>
           <li>review, respond to, and act on feedback you voluntarily submit;</li>
           <li>initiate and complete optional support purchases through Google Play;</li>
           <li>maintain security, diagnose technical problems, and improve the app; and</li>
@@ -563,11 +649,14 @@
         <h2 id="retention-heading">Retention and deletion</h2>
         <h3>On-device information</h3>
         <p>
-          Course progress and app preferences remain on your device until you reset them,
-          clear the app's storage, or uninstall the app. “Reset course progress” returns
-          the course to its initial state but keeps reading and appearance preferences.
-          To remove all locally stored RevertPath information, clear the app's storage in
-          your device settings or uninstall the app.
+          Course progress, app preferences, and Private Mode settings remain on your
+          device until you change or remove them, clear the app's storage, or uninstall
+          the app. “Reset course progress” returns the course to its initial state while
+          keeping reading, appearance, sound, and Private Mode preferences. Removing your
+          Private PIN inside Private Mode immediately deletes the stored local PIN hash.
+          To remove all locally stored RevertPath information (or if you ever forget your
+          Private PIN), clear the app's storage in your device settings or uninstall the
+          app.
         </p>
 
         <h3>Feedback information</h3>
@@ -589,11 +678,14 @@
         <span class="section-number" aria-hidden="true">06</span>
         <h2 id="security-heading">Security</h2>
         <p>
-          Local app information is kept within the app's private device storage and is
-          protected by the security controls of your operating system and device. External
-          Google and YouTube pages are accessed using encrypted HTTPS connections. We take
-          reasonable steps to limit access to feedback submissions and protect them from
-          unauthorised access, alteration, disclosure, or loss.
+          Local app information — including any optional salted Private PIN hash — is
+          kept within the app's private device storage and is protected by the security
+          controls of your operating system and device. When Private Mode is active, the
+          app additionally requests Android's secure-window protection to reduce visual
+          exposure in Recent Apps and screenshots. External Google and YouTube pages are
+          accessed using encrypted HTTPS connections. We take reasonable steps to limit
+          access to feedback submissions and protect them from unauthorised access,
+          alteration, disclosure, or loss.
         </p>
         <p class="note">
           No storage or transmission method is completely secure. Please keep your device
